@@ -1,0 +1,18 @@
+{
+  "files": {
+    "main.css": "/static/css/main.d869c5b3.css",
+    "main.js": "/static/js/main.06fbf5d5.js",
+    "static/media/farmers.jpg": "/static/media/farmers.343f09f75d23d154f0c3.jpg",
+    "static/media/about-banner.jpg": "/static/media/about-banner.b1ee0d241d60fbf1d3ea.jpg",
+    "static/media/global.jpg": "/static/media/global.0f4d7bc4497e8f1e5f9d.jpg",
+    "static/media/quality.jpg": "/static/media/quality.a547758ec84eaad7d140.jpg",
+    "static/media/logo.png": "/static/media/logo.d8044f24bebc5b7b3303.png",
+    "index.html": "/index.html",
+    "main.d869c5b3.css.map": "/static/css/main.d869c5b3.css.map",
+    "main.06fbf5d5.js.map": "/static/js/main.06fbf5d5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.d869c5b3.css",
+    "static/js/main.06fbf5d5.js"
+  ]
+}

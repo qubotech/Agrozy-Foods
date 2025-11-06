@@ -1,0 +1,196 @@
+/* 🌸 MAIN CONTAINER */
+.about-container {
+  width: 100%;
+  background-color: #fffdf9;
+  color: #333;
+  line-height: 1.8;
+  overflow: hidden;
+}
+
+/* 🌸 INTRO SECTION */
+.about-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.about-text {
+  flex: 1;
+  min-width: 340px;
+}
+
+.about-text h2 {
+  font-size: 2.5rem;
+  color: #7b3f00;
+  margin-bottom: 20px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.about-image {
+  flex: 1;
+  min-width: 340px;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+}
+
+/* 🌾 EXTRA (Journey) SECTION */
+.about-extra {
+  background-color: #fff6ed;
+  text-align: center;
+  padding: 60px 10%;
+  font-size: 1.1rem;
+  color: #444;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* 🌿 COMMON SECTION STYLE (Vision / Why Choose Us) */
+.about-section {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 80px 8%;
+  gap: 60px;
+  flex-wrap: wrap;
+}
+
+.about-section.reverse {
+  flex-direction: row-reverse;
+  background-color: #fffaf5;
+}
+
+.section-text {
+  flex: 1;
+  min-width: 340px;
+}
+
+.section-text h3 {
+  font-size: 2rem;
+  color: #8a420c;
+  margin-bottom: 16px;
+  font-weight: 700;
+  position: relative;
+}
+
+.section-text h3::after {
+  content: "";
+  display: block;
+  width: 60px;
+  height: 4px;
+  background-color: #ff8c00;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+.section-text p {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 16px;
+  text-align: justify;
+}
+
+.section-text ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.section-text ul li {
+  font-size: 1.05rem;
+  color: #444;
+  margin-bottom: 10px;
+  padding-left: 25px;
+  position: relative;
+}
+
+.section-text ul li::before {
+  content: "✔";
+  position: absolute;
+  left: 0;
+  color: #ff8c00;
+  font-weight: bold;
+}
+
+.section-image {
+  flex: 1;
+  min-width: 340px;
+}
+
+.section-image img {
+  width: 100%;
+  border-radius: 14px;
+  object-fit: cover;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease;
+}
+
+.section-image img:hover {
+  transform: scale(1.03);
+}
+
+/* 🌍 GLOBAL SECTION */
+.about-global {
+  text-align: center;
+  padding: 100px 10%;
+  background-color: #fff8ef;
+}
+
+.about-global h3 {
+  font-size: 2rem;
+  color: #7b3f00;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.about-global p {
+  font-size: 1.1rem;
+  max-width: 800px;
+  margin: 0 auto 40px;
+  color: #444;
+}
+
+.about-global img {
+  width: 80%;
+  max-width: 900px;
+  border-radius: 12px;
+  box-shadow: 0 8px 22px rgba(0, 0, 0, 0.1);
+}
+
+/* 📱 RESPONSIVE DESIGN */
+@media (max-width: 992px) {
+  .about-content,
+  .about-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .section-image,
+  .about-image {
+    margin-top: 20px;
+  }
+
+  .section-text ul li {
+    text-align: left;
+  }
+
+  .about-global img {
+    width: 100%;
+  }
+}
