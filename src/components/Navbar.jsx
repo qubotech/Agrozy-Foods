@@ -1,9 +1,10 @@
-import React from "react";
+import React, { useState } from "react";
 import { Link } from "react-router-dom";
 import "./Navbar.css";
 import logo from "../assets/logo.png";
 
 function Navbar() {
+  const [open, setOpen] = useState(false);
   return (
     <header className="navbar">
       <div className="nav-left">
@@ -14,10 +15,20 @@ function Navbar() {
         </Link>
       </div>
 
-      <nav className="nav-right">
-        <Link to="/">Home</Link>
-        <Link to="/about">About</Link>
-        <Link to="/contact">Contact</Link>
+      {/* Toggle button for small screens */}
+      <button
+        className={`nav-toggle ${open ? "open" : ""}`}
+        onClick={() => setOpen(!open)}
+        aria-expanded={open}
+        aria-label="Toggle navigation"
+      >
+        <span className="hamburger" aria-hidden="true"></span>
+      </button>
+
+      <nav className={`nav-right ${open ? "open" : ""}`}>
+        <Link to="/" onClick={() => setOpen(false)}>Home</Link>
+        <Link to="/about" onClick={() => setOpen(false)}>About</Link>
+        <Link to="/contact" onClick={() => setOpen(false)}>Contact</Link>
       </nav>
     </header>
   );

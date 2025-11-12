@@ -12,10 +12,10 @@ function Home() {
   <div className="home-hero-overlay"></div>
 
   <div className="home-content">
-    <h1>World’s 1st Premium Kashmiri Mongra Saffron</h1>
+    <h1>Welcome to AGROZY FOODS</h1>
     <p>
       Experience the purest A++ Grade saffron — handpicked from Kashmir’s
-      finest fields and trusted by chefs and connoisseurs worldwide.
+      finest fields.
     </p>
     <a href="/contact" className="cta-btn">Get in Touch</a>
   </div>
@@ -47,7 +47,7 @@ function Home() {
 
       {/* 🏆 WHY WE’RE NO.1 */}
       <section className="why-section">
-        <h2>Why We’re the World’s No.1 Saffron Brand</h2>
+        <h2>Why you choose AGROZY FOODS?</h2>
         <div className="why-grid">
           <div className="why-card">
             <img src="/images/quality.jpg" alt="Quality" />
@@ -69,8 +69,7 @@ function Home() {
             <img src="/images/export.jpg" alt="Export" />
             <h3>Global Reach</h3>
             <p>
-              Exported to over 20+ countries, trusted by Michelin-star chefs and
-              global spice brands.
+              We export all over the countries.
             </p>
           </div>
         </div>

@@ -2,7 +2,7 @@
   display: flex;
   align-items: center;
   text-decoration: none;
-  color: inherit;
+  color: #ffffff7e;
 }
 
 .logo {
@@ -14,4 +14,124 @@
   font-size: 1.5rem;
   font-weight: 600;
   color: #333;
+}
+
+/* --- Navbar layout and responsive rules --- */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 6%;
+  background: transparent;
+  position: relative;
+  z-index: 50;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.nav-right {
+  display: flex;
+  gap: 2px; /* reduced gap between links */
+  align-items: center;
+}
+
+.nav-right a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  padding: 6px 0px; /* slightly smaller padding to tighten spacing */
+  border-radius: 8px;
+}
+
+.nav-right a:hover,
+.nav-right a:focus {
+  background: rgba(178, 92, 27, 0.08);
+}
+
+/* toggle (hamburger) button - hidden on desktop */
+.nav-toggle {
+  display: none;
+  background: transparent;
+  border: 0;
+  padding: 8px;
+  cursor: pointer;
+}
+
+.nav-toggle:focus {
+  outline: 2px solid #b25c1b55;
+  outline-offset: 2px;
+}
+
+.nav-toggle .hamburger,
+.nav-toggle .hamburger::before,
+.nav-toggle .hamburger::after {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background: #333;
+  border-radius: 2px;
+  transition: transform 200ms ease, opacity 200ms ease;
+  position: relative;
+}
+
+.nav-toggle .hamburger::before,
+.nav-toggle .hamburger::after {
+  content: "";
+  position: absolute;
+  left: 0;
+}
+
+.nav-toggle .hamburger::before {
+  top: -7px;
+}
+
+.nav-toggle .hamburger::after {
+  top: 7px;
+}
+
+.nav-toggle.open .hamburger {
+  background: transparent;
+}
+
+.nav-toggle.open .hamburger::before {
+  transform: translateY(7px) rotate(45deg);
+}
+
+.nav-toggle.open .hamburger::after {
+  transform: translateY(-7px) rotate(-45deg);
+}
+
+/* Mobile rules */
+@media (max-width: 768px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .nav-right {
+    display: none; /* hidden by default on mobile */
+    position: absolute;
+    top: calc(100% + 8px);
+    right: 6%;
+    width: calc(100% - 12%);
+    max-width: 320px;
+    background: #ffffff;
+    box-shadow: 0 8px 26px rgba(0, 0, 0, 0.12);
+    border-radius: 10px;
+    flex-direction: column;
+    padding: 12px;
+  }
+
+  .nav-right.open {
+    display: flex;
+  }
+
+  .nav-right a {
+    padding: 10px 12px;
+    color: #333;
+    text-align: left;
+  }
 }

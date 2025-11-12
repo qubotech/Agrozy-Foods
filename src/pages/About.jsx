@@ -3,7 +3,7 @@ import "./About.css";
 import saffronImage from "../assets/about-banner.jpg";
 import qualityImage from "../assets/quality.jpg";
 import farmersImage from "../assets/farmers.jpg";
-import globalImage from "../assets/global.jpg";
+import globalImage from "../assets/global.png";
 
 const About = () => {
   return (
@@ -69,7 +69,7 @@ const About = () => {
         <div className="section-text">
           <h3>Why Choose Agrozy Foods?</h3>
           <ul>
-            <li>🌸 100% Pure & Lab-Certified Mongra Saffron</li>
+            <li>🌸 Pure & Lab-Certified Mongra Saffron</li>
             <li>🌿 Handpicked directly from Kashmiri farms</li>
             <li>💎 Vibrant color, aroma, and taste guaranteed</li>
             <li>🚚 Reliable export standards and packaging</li>
@@ -85,11 +85,7 @@ const About = () => {
       <div className="about-global">
         <h3>Our Global Presence</h3>
         <p>
-          Today, Agrozy Foods proudly exports premium saffron to over{" "}
-          <strong>25+ countries</strong>, building trust with distributors,
-          chefs, and wellness brands across the world. Our uncompromising
-          commitment to quality and authenticity makes us one of the world’s
-          leading saffron providers.
+          Agrozy Foods is just beginning, but we proudly supply premium saffron to buyers around the world. Our priority is delivering genuine, high-quality saffron with trusted, customer-focused service.
         </p>
         <img src={globalImage} alt="Global Agrozy" />
       </div>

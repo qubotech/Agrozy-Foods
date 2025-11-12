@@ -48,14 +48,14 @@ function Contact() {
 
       <div className="contact-details">
         <h2>Get in Touch</h2>
-        <p><strong>Phone:</strong> +91 8870408210</p>
+        <p><strong>Phone:</strong> +91 8754850821</p>
         <p><strong>Email:</strong> agrozyfoods@gmail.com</p>
         <p><strong>Address:</strong> Coimbatore, Tamil Nadu</p>
       </div>
 
       <div className="social-links">
         <a
-          href="https://wa.me/918870408210"
+          href="https://wa.me/+918754850821"
           target="_blank"
           rel="noreferrer"
           className="whatsapp"
@@ -63,7 +63,7 @@ function Contact() {
           WhatsApp
         </a>
         <a
-          href="https://www.instagram.com/agrozyfoods"
+          href="https://www.instagram.com/agrozy?igsh=b3B4bG11cnBvZXVi"
           target="_blank"
           rel="noreferrer"
           className="instagram"
